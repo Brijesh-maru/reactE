@@ -85,9 +85,10 @@ function Header() {
           </div>
         </div>
         {/* 1st navbar complete */}
+
         {/* 2nd navbar start */}
 
-        <nav className="navbar navbar-expand-lg  px-4 py-2 shadow-sm">
+        <nav className="navbar navbar-expand-lg  px-4 py-2 shadow-sm bg-white">
           <div className="container-fluid" style={{ maxWidth: "1380px" }}>
             <button
               className="navbar-toggler"

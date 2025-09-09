@@ -19,7 +19,6 @@ function App() {
         <Route path="Best" element={<Best />} />
         <Route path="About" element={<About />} />
         <Route path="Blog" element={<Blog />} />
-        {/* <Route path="" element={< />} /> */}
       </Routes>
     </div>
   );
